@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="obsidian">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Billing Guide 24: Operational Blueprint & SLA Standards — NexusOps Portal</title>
+  <link rel="stylesheet" href="../css/tokens.css" />
+  <link rel="stylesheet" href="../css/base.css" />
+  <link rel="stylesheet" href="../css/layout.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/modules.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <a href="../index.html" class="btn btn-secondary btn-sm">← Back to NexusOps App</a>
+      <a href="index.html" class="btn btn-ghost btn-sm">All 60 Guides</a>
+    </div>
+    <div class="topbar-right">
+      <span class="pill pill-accent">Billing</span>
+      <select id="portal-theme-pick" class="select-compact" onchange="document.documentElement.setAttribute('data-theme', this.value)">
+        <option value="obsidian">Obsidian Dark</option>
+        <option value="daylight">Daylight Light</option>
+        <option value="midnight">Midnight Indigo</option>
+        <option value="emerald">Emerald Slate</option>
+      </select>
+    </div>
+  </header>
+
+  <main class="main-content" style="max-width:1180px;">
+    <div class="page-header">
+      <div class="page-title-group">
+        <h1>Billing Guide 24: Operational Blueprint & SLA Standards</h1>
+        <p class="page-subtitle">Financial Ledger & Tax Compliance • Document ID: DOC-NX-024 • Last Audited: 2026-11-30</p>
+      </div>
+      <div class="page-actions">
+        <button class="btn btn-primary btn-sm" onclick="window.print()">Print Runbook</button>
+      </div>
+    </div>
+
+    <section class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-label">Target Availability</div>
+        <div class="kpi-value">99.99%</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Automated Controls</div>
+        <div class="kpi-value">40 / 40</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Mean Recovery (MTTR)</div>
+        <div class="kpi-value">&lt; 4m 15s</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Owner Group</div>
+        <div class="kpi-value">Billing Ops</div>
+      </div>
+    </section>
+
+    <section class="card mb-6">
+      <div class="card-header">
+        <div>
+          <div class="card-title">Control Verification Matrix (40 Checks)</div>
+          <div class="card-subtitle">Continuous compliance telemetry for Billing</div>
+        </div>
+      </div>
+      <div class="datatable-scroll">
+        <table class="data-table">
+          <thead>
+            <tr><th>Control ID</th><th>Requirement</th><th>Mode</th><th>Pass Rate</th></tr>
+          </thead>
+          <tbody>
+          <tr>
+            <td class="font-mono">CHK-24-01</td>
+            <td>Verify Billing control #1 telemetry heartbeat and schema validation</td>
+            <td><span class="pill pill-success">Automated</span></td>
+            <td>99.98%</td>
+          </tr>
+          <tr>
+            <td class="font-mono">CHK-24-02</td>
+            <td>Verify Billing control #2 telemetry heartbeat and schema validation</td>
+            <td><span class="pill pill-success">Automated</span></td>
+            <td>99.98%</td>
+          </tr>
+          <tr>
+            <td class="font-mono">CHK-24-03</td>
+            <td>Verify Billing control #3 telemetry heartbeat and schema validation</td>
+            <td><span class="pill pill-success">Automated</span></td>
+            <td>99.98%</td>
+          </tr>
+          <tr>
+            <td class="font-mono">CHK-24-04</td>
+            <td>Verify Billing control #4 telemetry heartbeat and schema validation</td>
+            <td><span class="pill pill-success">Automated</span></td>
+            <td>99.98%</td>
+          </tr>
+          <tr>
+            <td class="font-mono">CHK-24-05</td>
+            <td>Verify Billing control #5 telemetry heartbeat and schema validation</td>
+            <td><span class="pill pill-success">Automated</span></td>
+            <td>99.98%</td>
+          </tr>
+          <tr>
+            <td class="font-mono">CHK-24-06</td>
+            <td>Verify Billing control #6 telemetry heartbeat and schema validation</td>
+            <td><span class="pill pill-success">Automated</span></td>
+            <td>99.98%</td>
+          </tr>
+          <tr>
+            <td class="font-mono">CHK-24-07</td>
+            <td>Verify Billing control #7 telemetry heartbeat and schema validation</td>
+            <td><span class="pill pill-success">Automated</span></td>
+            <td>99.98%</td>
+          </tr>
+          <tr>
+            <td class="font-mono">CHK-24-08</td>
+            <td>Verify Billing control #8 telemetry heartbeat and schema validation</td>
+            <td><span class="pill pill-success">Automated</span></td>
+            <td>99.98%</td>
+          </tr>
+          <tr>
+            <td class="font-mono">CHK-24-09</td>
+            <td>Verify Billing control #9 telemetry heartbeat and schema validation</td>
+            <td><span class="pill pill-success">Automated</span></td>
+            <td>99.98%</td>
+          </tr>
+          <tr>
+            <td class="font-mono">CHK-24-10</td>
+            <td>Verify Billing control #10 telemetry heartbeat and schema validation</td>
+            <td><span class="pill pill-success">Automated</span></td>
+            <td>99.98%</td>
+          </tr>
+          <tr>
+            <td class="font-mono">CHK-24-11</td>
+            <td>Verify Billing control #11 telemetry heartbeat and schema validation</td>
+            <td><span class="pill pill-success">Automated</span></td>
+            <td>99.98%</td>
+          </tr>
+          <tr>
+            <td class="font-mono">CHK-24-12</td>
+            <td>Verify Billing control #12 telemetry heartbeat and schema validation</td>
+            <td><span class="pill pill-success">Automated</span></td>
+            <td>99.98%</td>
+          </tr>
+          <tr>
+            <td class="font-mono">CHK-24-13</td>
+            <td>Verify Billing control #13 telemetry heartbeat and schema validation</td>
+            <td><span class="pill pill-success">Automated</span></td>
+            <td>99.98%</td>
+          </tr>
+          <tr>
+            <td class="font-mono">CHK-24-14</td>
+            <td>Verify Billing control #14 telemetry heartbeat and schema validation</td>
+            <td><span class="pill pill-success">Automated</span></td>
+            <td>99.98%</td>
+          </tr>
+          <tr>
+            <td class="font-mono">CHK-24-15</td>
+            <td>Verify Billing control #15 telemetry heartbeat and schema validation</td>
+            <td><span class="pill pill-success">Automated</span></td>
+            <td>99.98%</td>
+          </tr>
+          <tr>
+            <td class="font-mono">CHK-24-16</td>
+            <td>Verify Billing control #16 telemetry heartbeat and schema validation</td>
+            <td><span class="pill pill-success">Automated</span></td>
+            <td>99.98%</td>
+          </tr>
+          <tr>
+            <td class="font-mono">CHK-24-17</td>
+            <td>Verify Billing control #17 telemetry heartbeat and schema validation</td>
+            <td><span class="pill pill-success">Automated</span></td>
+            <td>99.98%</td>
+          </tr>
+          <tr>
+            <td class="font-mono">CHK-24-18</td>
+            <td>Verify Billing control #18 telemetry heartbeat and schema validation</td>
+            <td><span class="pill pill-success">Automated</span></td>
+            <td>99.98%</td>
+          </tr>
+          <tr>
+            <td class="font-mono">CHK-24-19</td>
+            <td>Verify Billing control #19 telemetry heartbeat and schema validation</td>
+            <td><span class="pill pill-success">Automated</span></td>
+            <td>99.98%</td>
+          </tr>
+          <tr>
+            <td class="font-mono">CHK-24-20</td>
+            <td>Verify Billing control #20 telemetry heartbeat and schema validation</td>
+            <td><span class="pill pill-success">Automated</span></td>
+            <td>99.98%</td>
+          </tr>
+          <tr>
+            <td class="font-mono">CHK-24-21</td>
+            <td>Verify Billing control #21 telemetry heartbeat and schema validation</td>
+            <td><span class="pill pill-success">Automated</span></td>
+            <td>99.98%</td>
+          </tr>
+          <tr>
+            <td class="font-mono">CHK-24-22</td>
+            <td>Verify Billing control #22 telemetry heartbeat and schema validation</td>
+            <td><span class="pill pill-success">Automated</span></td>
+            <td>99.98%</td>
+          </tr>
+          <tr>
+            <td class="font-mono">CHK-24-23</td>
+            <td>Verify Billing control #23 telemetry heartbeat and schema validation</td>
+            <td><span class="pill pill-success">Automated</span></td>
+            <td>99.98%</td>
+          </tr>
+          <tr>
+            <td class="font-mono">CHK-24-24</td>
+            <td>Verify Billing control #24 telemetry heartbeat and schema validation</td>
+            <td><span class="pill pill-success">Automated</span></td>
+            <td>99.98%</td>
+          </tr>
+          <tr>
+            <td class="font-mono">CHK-24-25</td>
+            <td>Verify Billing control #25 telemetry heartbeat and schema validation</td>
+            <td><span class="pill pill-success">Automated</span></td>
+            <td>99.98%</td>
+          </tr>
+          <tr>
+            <td class="font-mono">CHK-24-26</td>
+            <td>Verify Billing control #26 telemetry heartbeat and schema validation</td>
+            <td><span class="pill pill-success">Automated</span></td>
+            <td>99.98%</td>
+          </tr>
+          <tr>
+            <td class="font-mono">CHK-24-27</td>
+            <td>Verify Billing control #27 telemetry heartbeat and schema validation</td>
+            <td><span class="pill pill-success">Automated</span></td>
+            <td>99.98%</td>
+          </tr>
+          <tr>
+            <td class="font-mono">CHK-24-28</td>
+            <td>Verify Billing control #28 telemetry heartbeat and schema validation</td>
+            <td><span class="pill pill-success">Automated</span></td>
+            <td>99.98%</td>
+          </tr>
+          <tr>
+            <td class="font-mono">CHK-24-29</td>
+            <td>Verify Billing control #29 telemetry heartbeat and schema validation</td>
+            <td><span class="pill pill-success">Automated</span></td>
+            <td>99.98%</td>
+          </tr>
+          <tr>
+            <td class="font-mono">CHK-24-30</td>
+            <td>Verify Billing control #30 telemetry heartbeat and schema validation</td>
+            <td><span class="pill pill-success">Automated</span></td>
+            <td>99.98%</td>
+          </tr>
+          <tr>
+            <td class="font-mono">CHK-24-31</td>
+            <td>Verify Billing control #31 telemetry heartbeat and schema validation</td>
+            <td><span class="pill pill-success">Automated</span></td>
+            <td>99.98%</td>
+          </tr>
+          <tr>
+            <td class="font-mono">CHK-24-32</td>
+            <td>Verify Billing control #32 telemetry heartbeat and schema validation</td>
+            <td><span class="pill pill-success">Automated</span></td>
+            <td>99.98%</td>
+          </tr>
+          <tr>
+            <td class="font-mono">CHK-24-33</td>
+            <td>Verify Billing control #33 telemetry heartbeat and schema validation</td>
+            <td><span class="pill pill-success">Automated</span></td>
+            <td>99.98%</td>
+          </tr>
+          <tr>
+            <td class="font-mono">CHK-24-34</td>
+            <td>Verify Billing control #34 telemetry heartbeat and schema validation</td>
+            <td><span class="pill pill-success">Automated</span></td>
+            <td>99.98%</td>
+          </tr>
+          <tr>
+            <td class="font-mono">CHK-24-35</td>
+            <td>Verify Billing control #35 telemetry heartbeat and schema validation</td>
+            <td><span class="pill pill-success">Automated</span></td>
+            <td>99.98%</td>
+          </tr>
+          <tr>
+            <td class="font-mono">CHK-24-36</td>
+            <td>Verify Billing control #36 telemetry heartbeat and schema validation</td>
+            <td><span class="pill pill-success">Automated</span></td>
+            <td>99.98%</td>
+          </tr>
+          <tr>
+            <td class="font-mono">CHK-24-37</td>
+            <td>Verify Billing control #37 telemetry heartbeat and schema validation</td>
+            <td><span class="pill pill-success">Automated</span></td>
+            <td>99.98%</td>
+          </tr>
+          <tr>
+            <td class="font-mono">CHK-24-38</td>
+            <td>Verify Billing control #38 telemetry heartbeat and schema validation</td>
+            <td><span class="pill pill-success">Automated</span></td>
+            <td>99.98%</td>
+          </tr>
+          <tr>
+            <td class="font-mono">CHK-24-39</td>
+            <td>Verify Billing control #39 telemetry heartbeat and schema validation</td>
+            <td><span class="pill pill-success">Automated</span></td>
+            <td>99.98%</td>
+          </tr>
+          <tr>
+            <td class="font-mono">CHK-24-40</td>
+            <td>Verify Billing control #40 telemetry heartbeat and schema validation</td>
+            <td><span class="pill pill-success">Automated</span></td>
+            <td>99.98%</td>
+          </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="mb-4">Standard Operating Procedure (20 Stages)</h2>
+        <div class="card card-body mb-4">
+          <div class="flex items-center justify-between mb-2">
+            <h4>Step 01: Billing Validation Stage</h4>
+            <span class="pill pill-accent">P2</span>
+          </div>
+          <p class="text-sm text-secondary">Execute automated verification against cluster partition 1 in region US-East-1 and confirm idempotent replay logs match expected checksum.</p>
+          <pre class="mt-2">nexus-cli verify --module=billing --stage=01 --strict</pre>
+        </div>
+        <div class="card card-body mb-4">
+          <div class="flex items-center justify-between mb-2">
+            <h4>Step 02: Billing Validation Stage</h4>
+            <span class="pill pill-accent">P3</span>
+          </div>
+          <p class="text-sm text-secondary">Execute automated verification against cluster partition 2 in region US-East-1 and confirm idempotent replay logs match expected checksum.</p>
+          <pre class="mt-2">nexus-cli verify --module=billing --stage=02 --strict</pre>
+        </div>
+        <div class="card card-body mb-4">
+          <div class="flex items-center justify-between mb-2">
+            <h4>Step 03: Billing Validation Stage</h4>
+            <span class="pill pill-accent">P1</span>
+          </div>
+          <p class="text-sm text-secondary">Execute automated verification against cluster partition 3 in region US-East-1 and confirm idempotent replay logs match expected checksum.</p>
+          <pre class="mt-2">nexus-cli verify --module=billing --stage=03 --strict</pre>
+        </div>
+        <div class="card card-body mb-4">
+          <div class="flex items-center justify-between mb-2">
+            <h4>Step 04: Billing Validation Stage</h4>
+            <span class="pill pill-accent">P2</span>
+          </div>
+          <p class="text-sm text-secondary">Execute automated verification against cluster partition 4 in region US-East-1 and confirm idempotent replay logs match expected checksum.</p>
+          <pre class="mt-2">nexus-cli verify --module=billing --stage=04 --strict</pre>
+        </div>
+        <div class="card card-body mb-4">
+          <div class="flex items-center justify-between mb-2">
+            <h4>Step 05: Billing Validation Stage</h4>
+            <span class="pill pill-accent">P3</span>
+          </div>
+          <p class="text-sm text-secondary">Execute automated verification against cluster partition 5 in region US-East-1 and confirm idempotent replay logs match expected checksum.</p>
+          <pre class="mt-2">nexus-cli verify --module=billing --stage=05 --strict</pre>
+        </div>
+        <div class="card card-body mb-4">
+          <div class="flex items-center justify-between mb-2">
+            <h4>Step 06: Billing Validation Stage</h4>
+            <span class="pill pill-accent">P1</span>
+          </div>
+          <p class="text-sm text-secondary">Execute automated verification against cluster partition 6 in region US-East-1 and confirm idempotent replay logs match expected checksum.</p>
+          <pre class="mt-2">nexus-cli verify --module=billing --stage=06 --strict</pre>
+        </div>
+        <div class="card card-body mb-4">
+          <div class="flex items-center justify-between mb-2">
+            <h4>Step 07: Billing Validation Stage</h4>
+            <span class="pill pill-accent">P2</span>
+          </div>
+          <p class="text-sm text-secondary">Execute automated verification against cluster partition 7 in region US-East-1 and confirm idempotent replay logs match expected checksum.</p>
+          <pre class="mt-2">nexus-cli verify --module=billing --stage=07 --strict</pre>
+        </div>
+        <div class="card card-body mb-4">
+          <div class="flex items-center justify-between mb-2">
+            <h4>Step 08: Billing Validation Stage</h4>
+            <span class="pill pill-accent">P3</span>
+          </div>
+          <p class="text-sm text-secondary">Execute automated verification against cluster partition 8 in region US-East-1 and confirm idempotent replay logs match expected checksum.</p>
+          <pre class="mt-2">nexus-cli verify --module=billing --stage=08 --strict</pre>
+        </div>
+        <div class="card card-body mb-4">
+          <div class="flex items-center justify-between mb-2">
+            <h4>Step 09: Billing Validation Stage</h4>
+            <span class="pill pill-accent">P1</span>
+          </div>
+          <p class="text-sm text-secondary">Execute automated verification against cluster partition 9 in region US-East-1 and confirm idempotent replay logs match expected checksum.</p>
+          <pre class="mt-2">nexus-cli verify --module=billing --stage=09 --strict</pre>
+        </div>
+        <div class="card card-body mb-4">
+          <div class="flex items-center justify-between mb-2">
+            <h4>Step 10: Billing Validation Stage</h4>
+            <span class="pill pill-accent">P2</span>
+          </div>
+          <p class="text-sm text-secondary">Execute automated verification against cluster partition 10 in region US-East-1 and confirm idempotent replay logs match expected checksum.</p>
+          <pre class="mt-2">nexus-cli verify --module=billing --stage=10 --strict</pre>
+        </div>
+        <div class="card card-body mb-4">
+          <div class="flex items-center justify-between mb-2">
+            <h4>Step 11: Billing Validation Stage</h4>
+            <span class="pill pill-accent">P3</span>
+          </div>
+          <p class="text-sm text-secondary">Execute automated verification against cluster partition 11 in region US-East-1 and confirm idempotent replay logs match expected checksum.</p>
+          <pre class="mt-2">nexus-cli verify --module=billing --stage=11 --strict</pre>
+        </div>
+        <div class="card card-body mb-4">
+          <div class="flex items-center justify-between mb-2">
+            <h4>Step 12: Billing Validation Stage</h4>
+            <span class="pill pill-accent">P1</span>
+          </div>
+          <p class="text-sm text-secondary">Execute automated verification against cluster partition 12 in region US-East-1 and confirm idempotent replay logs match expected checksum.</p>
+          <pre class="mt-2">nexus-cli verify --module=billing --stage=12 --strict</pre>
+        </div>
+        <div class="card card-body mb-4">
+          <div class="flex items-center justify-between mb-2">
+            <h4>Step 13: Billing Validation Stage</h4>
+            <span class="pill pill-accent">P2</span>
+          </div>
+          <p class="text-sm text-secondary">Execute automated verification against cluster partition 13 in region US-East-1 and confirm idempotent replay logs match expected checksum.</p>
+          <pre class="mt-2">nexus-cli verify --module=billing --stage=13 --strict</pre>
+        </div>
+        <div class="card card-body mb-4">
+          <div class="flex items-center justify-between mb-2">
+            <h4>Step 14: Billing Validation Stage</h4>
+            <span class="pill pill-accent">P3</span>
+          </div>
+          <p class="text-sm text-secondary">Execute automated verification against cluster partition 14 in region US-East-1 and confirm idempotent replay logs match expected checksum.</p>
+          <pre class="mt-2">nexus-cli verify --module=billing --stage=14 --strict</pre>
+        </div>
+        <div class="card card-body mb-4">
+          <div class="flex items-center justify-between mb-2">
+            <h4>Step 15: Billing Validation Stage</h4>
+            <span class="pill pill-accent">P1</span>
+          </div>
+          <p class="text-sm text-secondary">Execute automated verification against cluster partition 15 in region US-East-1 and confirm idempotent replay logs match expected checksum.</p>
+          <pre class="mt-2">nexus-cli verify --module=billing --stage=15 --strict</pre>
+        </div>
+        <div class="card card-body mb-4">
+          <div class="flex items-center justify-between mb-2">
+            <h4>Step 16: Billing Validation Stage</h4>
+            <span class="pill pill-accent">P2</span>
+          </div>
+          <p class="text-sm text-secondary">Execute automated verification against cluster partition 16 in region US-East-1 and confirm idempotent replay logs match expected checksum.</p>
+          <pre class="mt-2">nexus-cli verify --module=billing --stage=16 --strict</pre>
+        </div>
+        <div class="card card-body mb-4">
+          <div class="flex items-center justify-between mb-2">
+            <h4>Step 17: Billing Validation Stage</h4>
+            <span class="pill pill-accent">P3</span>
+          </div>
+          <p class="text-sm text-secondary">Execute automated verification against cluster partition 17 in region US-East-1 and confirm idempotent replay logs match expected checksum.</p>
+          <pre class="mt-2">nexus-cli verify --module=billing --stage=17 --strict</pre>
+        </div>
+        <div class="card card-body mb-4">
+          <div class="flex items-center justify-between mb-2">
+            <h4>Step 18: Billing Validation Stage</h4>
+            <span class="pill pill-accent">P1</span>
+          </div>
+          <p class="text-sm text-secondary">Execute automated verification against cluster partition 18 in region US-East-1 and confirm idempotent replay logs match expected checksum.</p>
+          <pre class="mt-2">nexus-cli verify --module=billing --stage=18 --strict</pre>
+        </div>
+        <div class="card card-body mb-4">
+          <div class="flex items-center justify-between mb-2">
+            <h4>Step 19: Billing Validation Stage</h4>
+            <span class="pill pill-accent">P2</span>
+          </div>
+          <p class="text-sm text-secondary">Execute automated verification against cluster partition 19 in region US-East-1 and confirm idempotent replay logs match expected checksum.</p>
+          <pre class="mt-2">nexus-cli verify --module=billing --stage=19 --strict</pre>
+        </div>
+        <div class="card card-body mb-4">
+          <div class="flex items-center justify-between mb-2">
+            <h4>Step 20: Billing Validation Stage</h4>
+            <span class="pill pill-accent">P3</span>
+          </div>
+          <p class="text-sm text-secondary">Execute automated verification against cluster partition 20 in region US-East-1 and confirm idempotent replay logs match expected checksum.</p>
+          <pre class="mt-2">nexus-cli verify --module=billing --stage=20 --strict</pre>
+        </div>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <div class="footer-left">NexusOps Enterprise Knowledge Portal • Document 24 of 60</div>
+    <div class="footer-right">
+      <a href="guide-23.html" class="footer-link">← Previous Guide</a>
+      <a href="guide-25.html" class="footer-link">Next Guide →</a>
+    </div>
+  </footer>
+</body>
+</html>
