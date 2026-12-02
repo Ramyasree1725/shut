@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="obsidian">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NexusOps Enterprise Suite — CRM, Analytics, Inventory & Ops</title>
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/modules.css" />
+</head>
+<body>
+  <div id="app-root" class="app-shell">
+    <aside id="sidebar" class="sidebar" aria-label="Primary Navigation">
+      <div class="sidebar-header">
+        <div class="brand-logo" id="brand-logo">
+          <span class="brand-mark">N</span>
+          <div class="brand-text">
+            <span class="brand-name">NexusOps</span>
+            <span class="brand-badge">ENTERPRISE</span>
+          </div>
+        </div>
+        <button id="sidebar-collapse-btn" class="icon-btn" title="Toggle Sidebar" aria-label="Toggle Sidebar"></button>
+      </div>
+      <div class="sidebar-search-trigger">
+        <button id="cmd-palette-trigger" class="cmd-trigger-btn">
+          <span class="cmd-trigger-icon" data-icon="search"></span>
+          <span class="cmd-trigger-label" data-i18n="common.quickSearch">Quick Jump...</span>
+          <kbd class="kbd">Ctrl+K</kbd>
+        </button>
+      </div>
+      <nav id="sidebar-nav" class="sidebar-nav"></nav>
+      <div class="sidebar-footer">
+        <div class="workspace-card" id="workspace-card">
+          <div class="workspace-avatar">AC</div>
+          <div class="workspace-meta">
+            <div class="workspace-name">Apex Cloud Corp</div>
+            <div class="workspace-plan">Enterprise Plan • 99.98% SLA</div>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <div class="main-wrapper">
+      <header id="topbar" class="topbar">
+        <div class="topbar-left">
+          <button id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Open Menu"></button>
+          <nav id="breadcrumbs" class="breadcrumbs" aria-label="Breadcrumb"></nav>
+        </div>
+        <div class="topbar-center">
+          <div class="global-env-pill">
+            <span class="status-dot status-online"></span>
+            <span id="env-status-text">Production • US-East-1</span>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <div class="topbar-actions">
+            <select id="locale-select" class="select-compact" aria-label="Select Language">
+              <option value="en">English (EN)</option>
+              <option value="te">తెలుగు (TE)</option>
+              <option value="hi">हिन्दी (HI)</option>
+              <option value="es">Español (ES)</option>
+              <option value="fr">Français (FR)</option>
+              <option value="de">Deutsch (DE)</option>
+              <option value="ja">日本語 (JA)</option>
+            </select>
+            <select id="theme-select" class="select-compact" aria-label="Select Theme">
+              <option value="obsidian">Obsidian Dark</option>
+              <option value="daylight">Daylight Light</option>
+              <option value="midnight">Midnight Indigo</option>
+              <option value="emerald">Emerald Slate</option>
+              <option value="sand">Warm Sand</option>
+              <option value="contrast">High Contrast</option>
+            </select>
+            <button id="notifications-btn" class="icon-btn badge-host" title="Notifications" aria-label="Notifications">
+              <span class="badge-count" id="notif-badge">7</span>
+            </button>
+            <button id="quick-create-btn" class="btn btn-primary btn-sm">+ New Record</button>
+            <button id="user-menu-btn" class="avatar-btn" title="Account Profile" aria-label="Account Profile">
+              <span class="avatar avatar-sm">RS</span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <main id="main-content" class="main-content" tabindex="-1"></main>
+
+      <footer class="app-footer">
+        <div class="footer-left">
+          <span>NexusOps Enterprise Suite v4.8.2</span>
+          <span class="sep">•</span>
+          <span id="footer-stats">Loading telemetry...</span>
+        </div>
+        <div class="footer-right">
+          <a href="#/docs" class="footer-link">API Reference</a>
+          <a href="#/audit" class="footer-link">Security & SOC2</a>
+          <a href="#/settings" class="footer-link">System Preferences</a>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <div id="modal-root" class="modal-root" aria-hidden="true"></div>
+  <div id="drawer-root" class="drawer-root" aria-hidden="true"></div>
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+  <div id="cmd-palette-root" class="cmd-palette-root" aria-hidden="true"></div>
+
+  <!-- Core Icons & Localization -->
+  <script defer src="js/core/icons.js"></script>
+  <script defer src="js/locales/en.js"></script>
+  <script defer src="js/locales/te.js"></script>
+  <script defer src="js/locales/hi.js"></script>
+  <script defer src="js/locales/es.js"></script>
+  <script defer src="js/locales/fr.js"></script>
+  <script defer src="js/locales/de.js"></script>
+  <script defer src="js/locales/ja.js"></script>
+
+  <!-- Rich Enterprise Datasets -->
+  <script defer src="js/data/crm_accounts.js"></script>
+  <script defer src="js/data/crm_deals.js"></script>
+  <script defer src="js/data/crm_contacts.js"></script>
+  <script defer src="js/data/inventory_catalog.js"></script>
+  <script defer src="js/data/inventory_warehouses.js"></script>
+  <script defer src="js/data/inventory_orders.js"></script>
+  <script defer src="js/data/analytics_metrics.js"></script>
+  <script defer src="js/data/billing_invoices.js"></script>
+  <script defer src="js/data/projects_tasks.js"></script>
+  <script defer src="js/data/team_directory.js"></script>
+  <script defer src="js/data/audit_events.js"></script>
+  <script defer src="js/data/api_specs.js"></script>
+
+  <!-- Core Application Engine -->
+  <script defer src="js/core/store.js"></script>
+  <script defer src="js/core/i18n.js"></script>
+  <script defer src="js/core/router.js"></script>
+  <script defer src="js/core/charts.js"></script>
+  <script defer src="js/core/datatable.js"></script>
+  <script defer src="js/core/components.js"></script>
+
+  <!-- Feature Modules -->
+  <script defer src="js/modules/dashboard.js"></script>
+  <script defer src="js/modules/crm.js"></script>
+  <script defer src="js/modules/analytics.js"></script>
+  <script defer src="js/modules/inventory.js"></script>
+  <script defer src="js/modules/projects.js"></script>
+  <script defer src="js/modules/billing.js"></script>
+  <script defer src="js/modules/team.js"></script>
+  <script defer src="js/modules/docs.js"></script>
+  <script defer src="js/modules/audit.js"></script>
+  <script defer src="js/modules/settings.js"></script>
+
+  <!-- App Bootstrap -->
+  <script defer src="js/app.js"></script>
+</body>
+</html>
